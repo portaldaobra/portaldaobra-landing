@@ -19,6 +19,8 @@
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": false,
     "noEmit": true,
+    /* A second `tsc --noEmit` in the same checkout re-checks only what changed (state: tsconfig.tsbuildinfo, git-ignored). */
+    "incremental": true,
 
     /* Linting */
     "skipLibCheck": true,
